@@ -44,7 +44,7 @@ export function ContactPage() {
                   <div>
                     <h3 className="font-bold text-lg mb-2">Coordination</h3>
                     <p className="text-black/70 leading-relaxed">
-                      The project is coordinated by a consortium of 9 partners including European academic institutions, industry partners, and third-country universities.
+                      The project is coordinated by a consortium of 8 partners including European academic institutions, industry partners, and third-country universities.
                     </p>
                   </div>
 
